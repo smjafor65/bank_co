@@ -1,0 +1,14 @@
+HTTrack3.49-2+htsswf+htsjava launched on Mon, 22 Sep 2025 11:11:20 at https://spaceraceit.com/html/bankco/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://spaceraceit.com/html/bankco/
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F  -%F  -%l "en, *" https://spaceraceit.com/html/bankco/ -O1 "E:\xampp\htdocs\New folder\bank_co" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar +https://spaceraceit.com/html/bankco/ )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:11:23	Warning: 	Note: due to https://spaceraceit.com remote robots.txt rules, links beginning with these path will be forbidden: /wp-admin/ (see in the options to disable this)
+11:12:16	Error: 	"Not Found" (404) at link https://spaceraceit.com/assets/images/background/404-bg.png (from https://spaceraceit.com/html/bankco/assets/css/output.css)
+11:12:16	Error: 	"Not Found" (404) at link https://spaceraceit.com/assets/images/background/404-dark.jpg (from https://spaceraceit.com/html/bankco/assets/css/output.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 59 seconds : 157 links scanned, 154 files written (7685812 bytes overall) [7724590 bytes received at 130925 bytes/sec], 14.2 requests per connection
+(2 errors, 1 warnings, 0 messages)
